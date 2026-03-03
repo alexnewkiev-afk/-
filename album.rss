@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/"
+     xmlns:jalbum="http://jalbum.net/jalbumrss">
+    <channel>
+        <title>Новый</title>
+   	<link>.</link>
+        <generator>jAlbum 11</generator>
+   		<description></description>
+        <jalbum:absolutePath></jalbum:absolutePath>
+    	<jalbum:link rel="sub" href="Photo/album.rss" />   	
+        <item>
+            <title>AlexNew</title>
+            <link>slides/AlexNew.jpg</link>
+            <pubDate>Thu, 29 May 2014 00:27:49 +0300</pubDate>
+            <description></description>
+            <media:description type="html"></media:description>
+            <media:thumbnail url="thumbs/AlexNew.jpg" width="124" height="67"/>
+            <media:content type="image/jpeg" url="slides/AlexNew.jpg" width="2012" height="1080"/>
+            <jalbum:exif originalDate="25.07.09 14:48" cameraMake="Canon" cameraModel="Canon EOS 5D"/>
+            <guid isPermaLink="false">slides/AlexNew.jpg</guid>
+        </item>
+    </channel>
+</rss>
